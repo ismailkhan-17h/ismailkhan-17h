@@ -48,21 +48,21 @@ Developed as a capstone outcome following the two-week **AI GPU Summer Internshi
 <tr>
 <td colspan="2" valign="top">
 
-### `// more in the works... (Data Engineering Roadmap)`
+### `// more in the works...`
 
 <pre>
 $ git log --oneline -1
-✔ shipped: legal-contract-clause-extractor [NLP / AI] — unstructured PDF to structured JSON
+✔ shipped: legal-contract-clause-extractor [NLP & Structured JSON Extraction]
 
 $ git status
 On branch main
-Changes staged for commit (Upcoming Data Engineering Builds):
-  - etl_pipeline_1.py      [Automated Python + SQL ETL Pipeline]
-  - data_warehouse_2.sql   [Dimensional Data Modeling & Analytics]
-  - cloud_ingestion_3.py   [Cloud Data Engineering & Orchestration]
-  - streaming_project_4.py [Real-Time Data Processing]
+Changes staged for commit:
+  - medallion_pipeline.py     [Databricks & PySpark multi-layer data movement]
+  - sql_warehouse_models.sql  [Analytical modeling & transformations]
+  - batch_ingestion_job.py    [Automated ingestion & data quality checks]
+  - lakehouse_workflow.py     [End-to-end orchestration]
 
-Stay tuned. 👀
+Stay tuned. 👀 Moving data cleanly across layers with Databricks & PySpark.
 </pre>
 
 </td>
