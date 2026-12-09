@@ -93,20 +93,34 @@ Stay tuned. 👀 Moving data cleanly across layers with Databricks & PySpark.
 
 ---
 
-## `GitHub Stats`
+## `📚 Learnings`
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=ismailkhan-17h&show_icons=true&theme=radical&hide_border=true&count_private=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ismailkhan-17h&layout=compact&theme=radical&hide_border=true" />
+### 🗄️ [learning-sql](https://github.com/ismailkhan-17h/learning-sql)
 
-</div>
+**SQL Fundamentals, Querying & Relational Practice (SSMS)**
 
-<div align="center">
+Structured practice repository documenting SQL concepts, query writing, joins, aggregations, window functions, and database exercises worked through in SQL Server Management Studio (SSMS).
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=ismailkhan-17h&theme=radical&hide_border=true)](https://git.io/streak-stats)
+`SQL` `SSMS` `T-SQL` `Data Querying`
 
-</div>
+</td>
+<td width="50%" valign="top">
+
+### 🐍 [learning-python](https://github.com/ismailkhan-17h/learning-python)
+
+**Python Core Programming & Data Foundations (VS Code)**
+
+Hands-on practice repository covering Python fundamentals, data structures, file handling, scripting, and problem-solving exercises built in VS Code as part of my Data Engineering roadmap.
+
+`Python` `VS Code` `Scripting` `Data Structures`
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -116,8 +130,7 @@ Stay tuned. 👀 Moving data cleanly across layers with Databricks & PySpark.
 
 [![GitHub](https://img.shields.io/badge/GitHub-ismailkhan--17h-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ismailkhan-17h)
 <!-- Replace the LinkedIn URL below with your actual LinkedIn profile link -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ismail%20Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ismail%20Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ismailkhan-42h)
 </div>
 
 ---
